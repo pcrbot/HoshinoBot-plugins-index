@@ -1,0 +1,13 @@
+{
+	"name": "codex_resets",
+	"link": "https://github.com/GaryDu0123/codex_resets",
+	"description": "基于codex-resets.com的Codex 额度重置提醒插件, 在额度重置或官方预告重置时推送图片或文字到群聊",
+	"authors": [
+		{
+			"name": "GaryDu0123",
+			"link": "https://github.com/GaryDu0123"
+		}
+	],
+	"stars": 0,
+	"last_updated": 1798413976
+}
