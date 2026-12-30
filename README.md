@@ -12,6 +12,7 @@
 <!-- legacy_start -->
 | 名称 | 作者 | 备注 | 收藏 | 最后更新 |
 | --- | --- | --- | --- | --- |
+| [多平台链接解析](https://github.com/GaryDu0123/link_parser) | [@GaryDu0123](https://github.com/GaryDu0123) | 链接解析插件, 自动解析群里分享的 B 站、抖音、小红书、微博、X、快手、贴吧、米游社、公众号、Steam 和 YouTube 链接 | 0 | 2026/12/30 |
 | [codex_resets](https://github.com/GaryDu0123/codex_resets) | [GaryDu0123](https://github.com/GaryDu0123) | 基于codex-resets.com的Codex 额度重置提醒插件, 在额度重置或官方预告重置时推送图片或文字到群聊 | 0 | 2026/12/27 |
 | [竞技场建议](https://github.com/SonderXiaoming/huannai_arena) | [@SonderXiaoming](https://www.cialloworld.com/) | 竞技场建议：HoshinoBot 公主连结竞技场查询与摸轴器模拟对战插件，支持 PostgreSQL | 13 | 2026/12/20 |
 | [maimaiDX](https://github.com/Yuri-YuzuChaN/maimaiDX) | [@Yuri-YuzuChaN](https://github.com/Yuri-YuzuChaN) | 街机音游舞萌DX查询插件，移植自xybot及mai-bot | 291 | 2026/12/17 |
