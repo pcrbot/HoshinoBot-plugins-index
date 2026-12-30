@@ -1,0 +1,13 @@
+{
+	"name": "多平台链接解析",
+	"link": "https://github.com/GaryDu0123/link_parser",
+	"description": "链接解析插件, 自动解析群里分享的 B 站、抖音、小红书、微博、X、快手、贴吧、米游社、公众号、Steam 和 YouTube 链接",
+	"authors": [
+		{
+			"name": "@GaryDu0123",
+			"link": "https://github.com/GaryDu0123"
+		}
+	],
+	"stars": 0,
+	"last_updated": 1798613349
+}
